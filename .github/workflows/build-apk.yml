@@ -1,4 +1,4 @@
-name: Build Android APK (2.0)
+name: Build 段评原型 APK
 
 on:
   push:
@@ -16,11 +16,12 @@ jobs:
         uses: flet-dev/flet-build-action@v1
         with:
           target: apk
+          build-version: 0.1.0
           build-number: ${{ github.run_number }}
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v5
         with:
-          name: 爽写2.0-apk
+          name: 段评原型-apk
           path: build/apk
           if-no-files-found: error
