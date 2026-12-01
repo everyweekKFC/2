@@ -1,14 +1,13 @@
 [project]
-name = "shuangxie"
-version = "2.0.0"
-description = "爽写2.0：极简小说写作 App（Flet + GitHub Actions 云打包 APK）"
+name = "shuangxie-comment-prototype"
+version = "0.1.0"
+description = "爽写2.0 段评功能最小原型（仅测试，不接真实书稿）"
 requires-python = ">=3.10"
-dependencies = ["flet"]
+dependencies = ["flet==1.1.4"]
 
 [tool.flet]
-# 应用显示名称（手机桌面 / 任务栏上看到的名字）
-product = "爽写2.0"
-# 组织名，反向域名写法
+# 手机桌面上显示的名字
+product = "段评原型"
 org = "com.example"
-# 安卓包名（唯一标识，发布后不能随便改）
-bundle_id = "com.example.shuangxie2"
+# 独立包名：可以和“爽写2.0”同时安装，数据互不影响
+bundle_id = "com.example.shuangxie.commentproto"
